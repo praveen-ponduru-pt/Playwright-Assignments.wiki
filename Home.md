@@ -8,8 +8,5 @@ Welcome to the Playwright-Assignments wiki!
 
 `npm playwright test <testfile>`  
 or  
-***
-
 `npm playwright test`  
 to run all tests
-
