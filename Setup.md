@@ -1,6 +1,6 @@
 Welcome to the Playwright-Assignments wiki!
 
-#Installing node
+#Installing node  
 `npm install`
 
 #Installing Playwright
