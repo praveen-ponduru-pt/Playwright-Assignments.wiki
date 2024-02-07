@@ -1,5 +1,8 @@
 Welcome to the Playwright-Assignments wiki!
 
+#Installing node
+`npm install`
+
 #Installing Playwright
 
 `npm init playwright@latest`
